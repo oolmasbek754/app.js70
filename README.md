@@ -27,3 +27,20 @@ A simple and clean **React Counter Application** built with `useState`.
 ---
 
 ## 📂 Project Structure
+
+---
+
+## ⚙️ How to Run
+
+```bash
+# Clone repository
+git clone https://github.com/your-username/counter-app.git
+
+# Go to project
+cd counter-app
+
+# Install dependencies
+npm install
+
+# Run project
+npm start
