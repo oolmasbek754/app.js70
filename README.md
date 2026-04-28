@@ -1,46 +1,39 @@
 # 🧮 Counter App
 
-A simple and clean **React Counter Application** built with `useState`.
+Simple React Counter App using useState.
 
 ---
 
 ## 🚀 Features
-- ➕ Increase counter
-- ➖ Decrease counter
-- 🔄 Reset to zero
-- 🎨 Color changes based on value
-- 💬 Status message display
+- Increase counter
+- Decrease counter
+- Reset counter
+- Message display
+- Color change based on value
 
 ---
 
 ## 🛠️ Tech Stack
-- React JS ⚛️
+- React JS
 - JavaScript
-- HTML & CSS (inline styles)
+- HTML
 
 ---
 
 ## 📸 Preview
-
-![Counter App](https://via.placeholder.com/600x300.png?text=Counter+App+Preview)
-
----
-
-## 📂 Project Structure
+Counter App UI
 
 ---
 
-## ⚙️ How to Run
+## 📂 Code
 
-```bash
-# Clone repository
-git clone https://github.com/your-username/counter-app.git
 
-# Go to project
-cd counter-app
+---
 
-# Install dependencies
-npm install
+## ⚙️ Run Project
 
-# Run project
-npm start
+
+---
+
+## 👨‍💻 Author
+Made by You
